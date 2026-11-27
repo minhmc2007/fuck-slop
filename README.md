@@ -10,8 +10,16 @@ A mandatory OpenCode v2.x skill that tells the agent to shut up and do the work.
 
 ## Install
 
+Bash / zsh:
+
 ```sh
 bash <(wget -qO- https://raw.githubusercontent.com/minhmc2007/fuck-slop/main/install.sh)
+```
+
+Fish:
+
+```fish
+wget -qO- https://raw.githubusercontent.com/minhmc2007/fuck-slop/main/install.sh | bash
 ```
 
 From a clone, no network needed after cloning:
@@ -22,6 +30,8 @@ cd fuck-slop
 bash install.sh
 ```
 
+Fish users can run `fish install.fish` instead.
+
 Requires bash, wget, and OpenCode v2.x.
 
 The installer writes:
@@ -31,11 +41,19 @@ The installer writes:
 
 ## Uninstall
 
+Bash / zsh:
+
 ```sh
 bash <(wget -qO- https://raw.githubusercontent.com/minhmc2007/fuck-slop/main/install.sh) --uninstall
 ```
 
-From a clone: `bash install.sh --uninstall`.
+Fish:
+
+```fish
+wget -qO- https://raw.githubusercontent.com/minhmc2007/fuck-slop/main/install.sh | bash -s -- --uninstall
+```
+
+From a clone: `bash install.sh --uninstall` or `fish install.fish --uninstall`.
 
 ## Docs
 

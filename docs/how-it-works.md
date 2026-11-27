@@ -9,6 +9,12 @@
 
 Both paths are global. No project files are touched.
 
+## Fish
+
+`install.fish` is a thin wrapper around `install.sh`. It runs the local copy
+when one exists and downloads it otherwise. It exists because fish has no
+`<(…)` process substitution.
+
 ## Why the AGENTS.md block
 
 OpenCode skills are lazy. The model sees only the ID, name, and description, and
